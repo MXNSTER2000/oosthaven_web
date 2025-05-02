@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ooosthaven | Luxury Perfumes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ["Playfair Display", "serif"],
+              sans: ["Montserrat", "sans-serif"],
+            },
+            colors: {
+              champagne: "#F3E5D8",
+              noir: "#1A1A1A",
+              taupe: "#D8C3A5",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-champagne text-noir font-sans">
+    <!-- Navigation -->
+    <nav
+      class="relative container mx-auto px-6 py-8 flex justify-between items-center"
+    >
+      <div class="text-2xl font-serif font-medium tracking-wider">
+        oosthaven
+      </div>
+      <div class="hidden md:flex space-x-8">
+        <a
+          href="https://api.whatsapp.com/send/?phone=%2B6282278434203&text&type=phone_number&app_absent=0"
+          class="hover:opacity-75 transition"
+          target="_blank"
+          >Shop</a
+        >
+        <a href="#" class="hover:opacity-75 transition">Collections</a>
+        <a href="#" class="hover:opacity-75 transition">Our Story</a>
+        <a
+          href="https://linktr.ee/oosthaven.fragrance"
+          target="_blank"
+          class="hover:opacity-75 transition"
+          >Contact</a
+        >
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="#" aria-label="Search">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+            />
+          </svg>
+        </a>
+        <a href="#" aria-label="Cart">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"
+            />
+          </svg>
+        </a>
+        <button class="md:hidden" aria-label="Menu">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="md:hidden px-6 pb-6 bg-champagne absolute top-full left-0 w-full z-50 shadow-md origin-top scale-y-0 opacity-0 transition-transform duration-300 ease-in-out"
+      >
+        <a
+          href="https://api.whatsapp.com/send/?phone=%2B6282278434203&text&type=phone_number&app_absent=0"
+          class="block py-2 hover:opacity-75 transition"
+          target="_blank"
+          >Shop</a
+        >
+        <a href="#" class="block py-2 hover:opacity-75 transition"
+          >Collections</a
+        >
+        <a href="#" class="block py-2 hover:opacity-75 transition">Our Story</a>
+        <a
+          href="https://linktr.ee/oosthaven.fragrance"
+          target="_blank"
+          class="block py-2 hover:opacity-75 transition"
+          >Contact</a
+        >
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative">
+      <div
+        class="container mx-auto px-6 pt-12 pb-24 md:py-24 flex flex-col md:flex-row items-center"
+      >
+        <div
+          class="md:w-1/2 mb-16 md:mb-0 aspect-[1/1] flex flex-col justify-center"
+        >
+          <h1
+            class="text-4xl md:text-6xl font-serif font-medium leading-tight mb-6"
+          >
+            The Essence of Timeless Elegance
+          </h1>
+          <p class="text-lg mb-8 max-w-md">
+            Discover our new collection of luxury fragrances crafted with rare
+            ingredients and meticulous attention to detail.
+          </p>
+          <div class="flex space-x-4">
+            <a
+              href="https://api.whatsapp.com/send/?phone=%2B6282278434203&text&type=phone_number&app_absent=0"
+              target="_blank"
+              class="bg-noir text-champagne px-8 py-3 font-medium hover:bg-opacity-90 transition"
+              >Shop Now</a
+            >
+            <a
+              href="https://shopee.co.id/oosthavenfragrance?uls_trackid=51mkep4q0296&utm_content=2iYruBMuZA7aPACMSZv7TMhMLUcF"
+              target="_blank"
+              class="border border-noir px-8 py-3 font-medium hover:bg-noir hover:text-champagne transition"
+              >Explore</a
+            >
+          </div>
+        </div>
+        <div class="md:w-1/2 flex justify-center aspect-[1/1]">
+          <div class="relative w-full h-full">
+            <div class="w-full h-full bg-taupe rounded-lg shadow-xl"></div>
+            <div
+              class="absolute -bottom-8 -right-8 w-full h-full border-2 border-noir rounded-lg"
+            >
+              <img
+                class="w-full h-full object-cover"
+                src="/assets/sweetrevenge.png"
+                alt="perfume"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collection -->
+    <section class="py-20 bg-noir text-champagne">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-serif mb-4">
+            Signature Collection
+          </h2>
+          <p class="max-w-2xl mx-auto opacity-80">
+            Each fragrance tells a story, crafted with the finest ingredients
+            from around the world.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <!-- Product 1 -->
+          <div class="group">
+            <div
+              class="aspect-[4/5] bg-taupe rounded-lg mb-6 overflow-hidden relative"
+            >
+              <div
+                class="absolute inset-5 bg-gradient-to-t from-noir via-transparent to-transparent opacity-75 group-hover:opacity-50 transition"
+              >
+                <a
+                  href="https://shopee.co.id/Oosthaven-Sweet-Revenge-Extrait-de-Perfume-50-ml-i.1391202141.24537689772?sp_atk=a65a6502-8d6f-4f0a-827d-3a6752df86ed"
+                  target="_blank"
+                >
+                  <img
+                    class="w-full h-full object-cover rounded-lg"
+                    src="/assets/p1.jpg"
+                    alt=""
+                /></a>
+              </div>
+            </div>
+            <h3 class="text-xl font-serif mb-2">Sweet Revenge</h3>
+            <p class="opacity-80 mb-4">
+              People are curious, "I love a fragrance that strikes the perfect
+              balance between masculine and soft, allowing both men and women to
+              enjoy the same product." So Sweet Revenge makes your dreams come
+              true.
+            </p>
+            <p class="font-medium">Rp.189.000</p>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="group">
+            <div
+              class="aspect-[4/5] bg-taupe rounded-lg mb-6 overflow-hidden relative"
+            >
+              <div
+                class="absolute inset-5 bg-gradient-to-t from-noir via-transparent to-transparent opacity-75 group-hover:opacity-50 transition"
+              >
+                <a
+                  href="https://shopee.co.id/Oosthaven-Prof-Extrait-De-Perfume-50-ml-i.1391202141.25237691364"
+                  target="_blank"
+                >
+                  <img
+                    class="w-full h-full object-cover rounded-lg"
+                    src="/assets/p2.jpg"
+                    alt=""
+                /></a>
+              </div>
+            </div>
+            <h3 class="text-xl font-serif mb-2">PROF</h3>
+            <p class="opacity-80 mb-4">
+              People are curious, "I love a fragrance that strikes the perfect
+              balance between classy and elegant, allowing men to have character
+              through scent." So, PROF makes your dreams come true. Don't wait
+              the hype pass, be part of the hype.
+            </p>
+            <p class="font-medium">Rp.189.000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20">
+      <div
+        class="container mx-auto px-6 flex flex-col md:flex-row items-center"
+      >
+        <div class="md:w-1/2 mb-12 md:mb-0 md:pr-12">
+          <div class="h-96 w-full bg-taupe rounded-lg">
+            <img
+              class="w-full h-full object-cover rounded-lg"
+              src="/assets/p3.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+        <div class="md:w-1/2">
+          <h2 class="text-3xl md:text-4xl font-serif mb-6">
+            The Art of Perfumery
+          </h2>
+          <p class="mb-6">
+            Founded in Lampung, Indonesia in 2023, oosthaven has been crafting
+            exceptional fragrances. Our master perfumers combine traditional
+            techniques with innovative accords to create scents that stand the
+            test of time.
+          </p>
+          <p class="mb-8">
+            Each bottle is a testament to our commitment to quality,
+            sustainability, and the purest ingredients sourced from ethical
+            suppliers worldwide.
+          </p>
+          <a
+            href="https://www.instagram.com/ohav.id/"
+            target="_blank"
+            class="border-b border-noir pb-1 hover:opacity-75 transition"
+            >Our Story</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-20 bg-noir text-champagne">
+      <div class="container mx-auto px-6 max-w-4xl text-center">
+        <h2 class="text-3xl md:text-4xl font-serif mb-6">Join Our World</h2>
+        <p class="mb-8 opacity-80">
+          Subscribe to receive exclusive offers, fragrance insights, and early
+          access to new collections.
+        </p>
+        <form class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto">
+          <input
+            type="email"
+            placeholder="Your email address"
+            class="flex-grow px-4 py-3 bg-transparent border border-champagne rounded focus:outline-none focus:ring-1 focus:ring-champagne"
+          />
+          <button
+            type="submit"
+            class="px-8 py-3 bg-champagne text-noir font-medium hover:bg-opacity-90 transition"
+          >
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div
+            class="text-2xl font-serif font-medium tracking-wider mb-6 md:mb-0"
+          >
+            oosthaven
+          </div>
+          <div class="flex space-x-6 mb-6 md:mb-0">
+            <a href="#" aria-label="Add">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M12 6v6m0 0v6m0-6h6m-6 0H6"
+                />
+              </svg>
+            </a>
+            <a href="#" aria-label="Heart">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                />
+              </svg>
+            </a>
+          </div>
+          <div class="text-sm opacity-75">
+            &copy; 2025 oosthaven/OHAV.id. All rights reserved.
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden px-6 pb-6">
+      <a
+        href="https://api.whatsapp.com/send/?phone=%2B6282278434203&text&type=phone_number&app_absent=0"
+        class="block py-2 hover:opacity-75 transition"
+        target="_blank"
+        >Shop</a
+      >
+      <a href="#" class="block py-2 hover:opacity-75 transition">Collections</a>
+      <a
+        href="https://www.instagram.com/ohav.id/"
+        target="_blank"
+        class="block py-2 hover:opacity-75 transition"
+        >Our Story</a
+      >
+      <a
+        href="https://linktr.ee/oosthaven.fragrance"
+        target="_blank"
+        class="block py-2 hover:opacity-75 transition"
+        >Contact</a
+      >
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const menuButton = document.querySelector('button[aria-label="Menu"]');
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        if (menuButton && mobileMenu) {
+          menuButton.addEventListener("click", (event) => {
+            event.stopPropagation();
+            if (mobileMenu.classList.contains("scale-y-0")) {
+              mobileMenu.classList.remove("scale-y-0", "opacity-0");
+              mobileMenu.classList.add("scale-y-100", "opacity-100");
+            } else {
+              mobileMenu.classList.add("scale-y-0", "opacity-0");
+              mobileMenu.classList.remove("scale-y-100", "opacity-100");
+            }
+          });
+
+          // Close menu when clicking outside
+          document.addEventListener("click", (event) => {
+            const isClickInsideMenu = mobileMenu.contains(event.target);
+            const isClickOnButton = menuButton.contains(event.target);
+            if (
+              !isClickInsideMenu &&
+              !isClickOnButton &&
+              !mobileMenu.classList.contains("scale-y-0")
+            ) {
+              mobileMenu.classList.add("scale-y-0", "opacity-0");
+              mobileMenu.classList.remove("scale-y-100", "opacity-100");
+            }
+          });
+        } else {
+          console.error("Menu button or mobile menu not found");
+        }
+      });
+    </script>
+  </body>
+</html>
